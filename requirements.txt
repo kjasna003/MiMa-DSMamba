@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-image
+opencv-python-headless
+tqdm
+pydicom
+idc-index
+torch
+timm>=1.0.20
+huggingface_hub
+jupyter
